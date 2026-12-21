@@ -7,7 +7,7 @@ AIエージェント用のskillを、インストールする前に点検する�
 ## インストール
 
 ```bash
-npx skills add yskuwabc/skill-safety-audit
+npx skills add yusuke-0613/skill-safety-audit
 ```
 
 または、このフォルダを、使っているAIツールのskillsフォルダに置いてください。
